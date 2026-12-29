@@ -1,0 +1,295 @@
+/* src/components/customer/GiftMessage.css */
+
+/* Hidden SVG Filters Container */
+.gift-svg-filters {
+  position: absolute;
+  width: 0;
+  height: 0;
+  pointer-events: none;
+  overflow: hidden;
+}
+
+/* Modal Overlay Backdrop (subtle blur, centered on all screens) */
+.gift-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483600;
+  background: rgba(0, 0, 0, 0.14);
+  backdrop-filter: blur(2.5px);
+  -webkit-backdrop-filter: blur(2.5px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 1rem;
+  overflow: hidden;
+  pointer-events: auto;
+  opacity: 0;
+  transition: opacity 0.35s ease;
+}
+
+.gift-modal-backdrop.is-open {
+  opacity: 1;
+}
+
+/* Paper Wrapper for positioning seal, close button, and action button */
+.gift-paper-wrapper {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: auto;
+  padding-top: 1.25rem;
+  width: min(440px, 90vw);
+  max-height: 92vh;
+  box-sizing: border-box;
+  pointer-events: auto;
+  transform: translateY(100vh) rotate(5deg) scale(0.9);
+  transition: transform 0.65s cubic-bezier(0.2, 0.9, 0.25, 1), opacity 0.55s ease;
+  opacity: 0;
+}
+
+.gift-modal-backdrop.is-open .gift-paper-wrapper {
+  transform: translateY(0) rotate(-0.6deg) scale(1);
+  opacity: 1;
+}
+
+/* Reduced Motion Override */
+@media (prefers-reduced-motion: reduce) {
+  .gift-modal-backdrop {
+    transition: none !important;
+  }
+  .gift-paper-wrapper {
+    transition: none !important;
+    transform: translateY(0) rotate(-0.6deg) scale(1) !important;
+  }
+  .gift-wax-seal {
+    animation: none !important;
+    transform: scale(1) !important;
+  }
+}
+
+/* Wax Seal SVG (pops in just after paper lands) */
+.gift-wax-seal {
+  position: absolute;
+  top: 0.35rem; /* Overlaps paper top edge */
+  left: 50%;
+  transform: translateX(-50%) scale(0);
+  z-index: 25;
+  filter: drop-shadow(0 4px 8px rgba(35, 4, 4, 0.45));
+  pointer-events: none;
+}
+
+.gift-modal-backdrop.is-open .gift-wax-seal {
+  animation: giftSealPop 0.55s cubic-bezier(0.34, 1.56, 0.64, 1) 0.6s forwards;
+}
+
+@keyframes giftSealPop {
+  0% {
+    transform: translateX(-50%) scale(0);
+  }
+  75% {
+    transform: translateX(-50%) scale(1.15);
+  }
+  100% {
+    transform: translateX(-50%) scale(1);
+  }
+}
+
+/* Main Paper Container (Portrait, taller than wide) */
+.gift-paper-container {
+  position: relative;
+  width: 100%;
+  height: min(78vh, 640px);
+  box-sizing: border-box;
+  padding: 2.25rem 1.75rem 1.5rem 1.75rem;
+  display: flex;
+  flex-direction: column;
+  filter: drop-shadow(0 14px 28px rgba(18, 2, 2, 0.5));
+  user-select: text;
+  overflow: hidden;
+}
+
+/* Deckled Edge Paper Base Background with SVG filter */
+.gift-paper-base {
+  position: absolute;
+  inset: 0;
+  background-color: #f1ecd9;
+  border-radius: 4px;
+  filter: url(#deckled-edge-filter);
+  z-index: 1;
+}
+
+/* Paper Grain Texture (Multiply SVG feTurbulence) */
+.gift-paper-grain {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px;
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+  mix-blend-mode: multiply;
+  opacity: 0.55;
+  pointer-events: none;
+  z-index: 2;
+  filter: url(#deckled-edge-filter);
+}
+
+/* Paper Subtle Vignette / Edge Aging */
+.gift-paper-vignette {
+  position: absolute;
+  inset: 0;
+  border-radius: 4px;
+  background: radial-gradient(circle at 50% 50%, transparent 60%, rgba(135, 102, 63, 0.18) 100%);
+  pointer-events: none;
+  z-index: 3;
+}
+
+/* Paper Content Layer (NOT filtered by SVG displacement so text remains tack-sharp) */
+.gift-paper-content {
+  position: relative;
+  z-index: 10;
+  display: flex;
+  flex-direction: column;
+  flex: 1 1 auto;
+  min-height: 0;
+  height: 100%;
+}
+
+/* Labels: To: and From: */
+.gift-handwriting-label {
+  font-family: 'Caveat', cursive;
+  font-size: 26px;
+  line-height: 32px;
+  font-weight: 700;
+  color: #3a2a1c;
+  display: inline-block;
+  margin-right: 8px;
+  user-select: none;
+}
+
+/* Row for To: and Recipient Name */
+.gift-field-row {
+  display: flex;
+  align-items: baseline;
+  margin-bottom: 0.65rem;
+  flex-shrink: 0;
+}
+
+/* Handwritten ContentEditable Input Fields */
+.gift-editable-field {
+  font-family: 'Caveat', cursive;
+  font-size: 26px;
+  line-height: 32px;
+  color: #1e2f5c; /* Deep blue ink */
+  caret-color: #1e2f5c;
+  outline: none !important;
+  border: none !important;
+  background: transparent !important;
+  box-shadow: none !important;
+  white-space: pre-wrap;
+  word-break: break-word;
+  flex: 1;
+  min-height: 32px;
+  cursor: text;
+}
+
+.gift-editable-field:focus {
+  outline: none !important;
+  border: none !important;
+  box-shadow: none !important;
+}
+
+/* Placeholder using :empty:before and data-ph */
+.gift-editable-field:empty:before {
+  content: attr(data-ph);
+  color: rgba(70, 50, 30, 0.38);
+  pointer-events: none;
+  display: inline-block;
+}
+
+/* Message Area (flex: 1 to take available space, comfortable 200px-240px writing space) */
+.gift-message-area {
+  flex: 1 1 auto;
+  min-height: 180px;
+  max-height: 280px;
+  overflow-y: auto;
+  margin: 0.35rem 0 0.5rem 0;
+  padding: 0.25rem 0;
+  line-height: 32px;
+}
+
+/* Scrollbar for message area */
+.gift-message-area::-webkit-scrollbar {
+  width: 4px;
+}
+.gift-message-area::-webkit-scrollbar-thumb {
+  background: rgba(135, 102, 63, 0.3);
+  border-radius: 4px;
+}
+
+/* Character Counter below message (subtle, pencil style) */
+.gift-char-counter {
+  font-family: 'Caveat', cursive;
+  font-size: 15px;
+  color: rgba(70, 50, 30, 0.45);
+  text-align: right;
+  margin-top: -0.25rem;
+  margin-bottom: 0.35rem;
+  user-select: none;
+  flex-shrink: 0;
+}
+
+/* Add to Order Action Button */
+.gift-add-btn {
+  margin-top: 0.85rem;
+  margin-bottom: 0.25rem;
+  background-color: #f1ecd9;
+  color: #4a0d0d;
+  font-family: inherit;
+  font-size: 0.8125rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  padding: 0.65rem 2.25rem;
+  border-radius: 9999px;
+  border: 1px solid rgba(74, 13, 13, 0.25);
+  cursor: pointer;
+  box-shadow: 0 4px 14px rgba(25, 4, 4, 0.35);
+  transition: all 0.2s ease;
+  z-index: 10;
+  flex-shrink: 0;
+}
+
+.gift-add-btn:hover {
+  background-color: #f9f5e8;
+  color: #611010;
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(25, 4, 4, 0.45);
+}
+
+.gift-add-btn:active {
+  transform: translateY(0);
+}
+
+/* Close Button pinned to top-right corner of the paper card */
+.gift-modal-close {
+  position: absolute;
+  top: 0.35rem;
+  right: -0.5rem;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 50%;
+  background: rgba(42, 22, 14, 0.88);
+  color: #f1ecd9;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  z-index: 30;
+}
+
+.gift-modal-close:hover {
+  background: #2a160e;
+  transform: scale(1.06);
+}

@@ -1,0 +1,7 @@
+/* src/utils/language/translateStyles.css */
+
+.translate-dropdown-container {
+  display: inline-flex;
+  align-items: center;
+  position: relative;
+}

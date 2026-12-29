@@ -1,0 +1,2083 @@
+{
+  "users": [
+    {
+      "_id": "660000000000000000000301",
+      "name": "Aarav Sharma",
+      "email": "customer@vendora.com",
+      "phone": "9876543213",
+      "password": "$2a$10$u53cAo257PLA2qK10K/R3ebEdpQUVjGThZlwbaLKV5z8PIVhf01yS",
+      "role": "user",
+      "referralCode": "USR00001",
+      "kycStatus": "approved",
+      "status": "active",
+      "createdAt": "2026-12-29T15:28:57.556Z",
+      "updatedAt": "2026-12-29T15:28:57.556Z"
+    }
+  ],
+  "vendors": [
+    {
+      "_id": "660000000000000000000201",
+      "name": "Maison Royale",
+      "businessName": "Maison Royale Atelier",
+      "email": "vendor@vendora.com",
+      "phone": "9876543212",
+      "password": "$2a$10$u53cAo257PLA2qK10K/R3ebEdpQUVjGThZlwbaLKV5z8PIVhf01yS",
+      "role": "vendor",
+      "kycStatus": "approved",
+      "status": "active",
+      "createdAt": "2026-12-29T15:28:57.539Z",
+      "updatedAt": "2026-12-29T15:28:57.539Z"
+    }
+  ],
+  "influencers": [
+    {
+      "_id": "660000000000000000000401",
+      "name": "Ananya Verma",
+      "email": "influencer@vendora.com",
+      "phone": "9876543214",
+      "password": "$2a$10$u53cAo257PLA2qK10K/R3ebEdpQUVjGThZlwbaLKV5z8PIVhf01yS",
+      "handle": "@ananyaluxury",
+      "niche": "Luxury Fashion & Watches",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "chargePerReel": 5000,
+      "referralCode": "INF00001",
+      "role": "influencer",
+      "kycStatus": "approved",
+      "status": "active",
+      "createdAt": "2026-12-29T15:28:57.573Z",
+      "updatedAt": "2026-12-29T15:28:57.573Z"
+    }
+  ],
+  "admins": [
+    {
+      "_id": "660000000000000000000101",
+      "name": "Super Admin",
+      "email": "admin@vendora.com",
+      "phone": "9876543210",
+      "password": "$2a$10$w5PAoygjRi/nIZ1NTlNBl.ECartyEhAemurBB1hycMHtaj7UBQp5i",
+      "role": "admin",
+      "status": "active",
+      "createdAt": "2026-12-29T15:28:57.519Z",
+      "updatedAt": "2026-12-29T15:28:57.519Z"
+    }
+  ],
+  "subadmins": [
+    {
+      "_id": "660000000000000000000102",
+      "name": "Operations SubAdmin",
+      "email": "subadmin@vendora.com",
+      "phone": "9876543211",
+      "password": "$2a$10$w5PAoygjRi/nIZ1NTlNBl.ECartyEhAemurBB1hycMHtaj7UBQp5i",
+      "role": "subadmin",
+      "permissions": [
+        "influencers",
+        "orders"
+      ],
+      "status": "active",
+      "createdAt": "2026-12-29T15:28:57.530Z",
+      "updatedAt": "2026-12-29T15:28:57.530Z"
+    }
+  ],
+  "categories": [
+    {
+      "_id": "660000000000000000000501",
+      "name": "Luxury Watches",
+      "slug": "luxury-watches",
+      "description": "Swiss & heritage timepieces",
+      "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=600",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.591Z",
+      "updatedAt": "2026-12-29T15:28:57.591Z"
+    },
+    {
+      "_id": "660000000000000000000502",
+      "name": "Designer Apparel",
+      "slug": "designer-apparel",
+      "description": "Curated classic and couture fashion",
+      "image": "https://images.unsplash.com/photo-1445205170230-053b83016050?w=600",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.599Z",
+      "updatedAt": "2026-12-29T15:28:57.599Z"
+    },
+    {
+      "_id": "660000000000000000000503",
+      "name": "Fashion",
+      "slug": "fashion",
+      "description": "Seasonal apparel & everyday wardrobe",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.630Z",
+      "updatedAt": "2026-12-29T15:28:57.630Z"
+    },
+    {
+      "_id": "660000000000000000000504",
+      "name": "Electronics",
+      "slug": "electronics",
+      "description": "Audio, wearables & smart tech",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.646Z",
+      "updatedAt": "2026-12-29T15:28:57.646Z"
+    },
+    {
+      "_id": "660000000000000000000505",
+      "name": "Beauty",
+      "slug": "beauty",
+      "description": "Skincare, cosmetics & self-care",
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.665Z",
+      "updatedAt": "2026-12-29T15:28:57.665Z"
+    },
+    {
+      "_id": "660000000000000000000506",
+      "name": "Home & Living",
+      "slug": "home-living",
+      "description": "Lighting, decor & modern living",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.683Z",
+      "updatedAt": "2026-12-29T15:28:57.683Z"
+    },
+    {
+      "_id": "660000000000000000000507",
+      "name": "Footwear",
+      "slug": "footwear",
+      "description": "Sneakers, loafers & artisanal shoes",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.701Z",
+      "updatedAt": "2026-12-29T15:28:57.701Z"
+    },
+    {
+      "_id": "660000000000000000000508",
+      "name": "Bags & Luggage",
+      "slug": "bags-luggage",
+      "description": "Totes, crossbodies & travel gear",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.723Z",
+      "updatedAt": "2026-12-29T15:28:57.723Z"
+    },
+    {
+      "_id": "660000000000000000000509",
+      "name": "Jewellery",
+      "slug": "jewellery",
+      "description": "Fine rings, bracelets & necklaces",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.743Z",
+      "updatedAt": "2026-12-29T15:28:57.743Z"
+    },
+    {
+      "_id": "660000000000000000000510",
+      "name": "Fragrances",
+      "slug": "fragrances",
+      "description": "Signature eau de parfum & colognes",
+      "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.760Z",
+      "updatedAt": "2026-12-29T15:28:57.760Z"
+    },
+    {
+      "_id": "660000000000000000000511",
+      "name": "Fitness & Sports",
+      "slug": "fitness-sports",
+      "description": "Activewear, gear & wellness essentials",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.781Z",
+      "updatedAt": "2026-12-29T15:28:57.781Z"
+    },
+    {
+      "_id": "660000000000000000000512",
+      "name": "Kids & Baby",
+      "slug": "kids-baby",
+      "description": "Playful apparel, toys & nursery picks",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.799Z",
+      "updatedAt": "2026-12-29T15:28:57.799Z"
+    },
+    {
+      "_id": "660000000000000000000513",
+      "name": "Books & Stationery",
+      "slug": "books-stationery",
+      "description": "Curated reads, journals & desk tools",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.815Z",
+      "updatedAt": "2026-12-29T15:28:57.815Z"
+    },
+    {
+      "_id": "660000000000000000000514",
+      "name": "Eyewear",
+      "slug": "eyewear",
+      "description": "Polarized sunglasses & optical frames",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800",
+      "isActive": true,
+      "isHome": true,
+      "createdAt": "2026-12-29T15:28:57.832Z",
+      "updatedAt": "2026-12-29T15:28:57.832Z"
+    }
+  ],
+  "subcategories": [
+    {
+      "_id": "660000000000000000000601",
+      "name": "Chronographs",
+      "slug": "chronographs",
+      "categoryId": "660000000000000000000501",
+      "category": "660000000000000000000501",
+      "description": "Precision chronograph watches",
+      "image": "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=600",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.608Z",
+      "updatedAt": "2026-12-29T15:28:57.608Z"
+    },
+    {
+      "_id": "660000000000000000000602",
+      "name": "Evening Wear",
+      "slug": "evening-wear",
+      "categoryId": "660000000000000000000502",
+      "category": "660000000000000000000502",
+      "description": "Tailored evening attire",
+      "image": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=600",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.616Z",
+      "updatedAt": "2026-12-29T15:28:57.616Z"
+    },
+    {
+      "_id": "660000000000000000000610",
+      "name": "Fashion Essentials",
+      "slug": "fashion-essentials",
+      "categoryId": "660000000000000000000503",
+      "category": "660000000000000000000503",
+      "description": "Seasonal apparel & everyday wardrobe",
+      "image": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.637Z",
+      "updatedAt": "2026-12-29T15:28:57.637Z"
+    },
+    {
+      "_id": "660000000000000000000611",
+      "name": "Electronics Essentials",
+      "slug": "electronics-essentials",
+      "categoryId": "660000000000000000000504",
+      "category": "660000000000000000000504",
+      "description": "Audio, wearables & smart tech",
+      "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.654Z",
+      "updatedAt": "2026-12-29T15:28:57.654Z"
+    },
+    {
+      "_id": "660000000000000000000612",
+      "name": "Beauty Essentials",
+      "slug": "beauty-essentials",
+      "categoryId": "660000000000000000000505",
+      "category": "660000000000000000000505",
+      "description": "Skincare, cosmetics & self-care",
+      "image": "https://images.unsplash.com/photo-1596462502278-27bfdc403348?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.675Z",
+      "updatedAt": "2026-12-29T15:28:57.675Z"
+    },
+    {
+      "_id": "660000000000000000000613",
+      "name": "Home & Living Essentials",
+      "slug": "home-living-essentials",
+      "categoryId": "660000000000000000000506",
+      "category": "660000000000000000000506",
+      "description": "Lighting, decor & modern living",
+      "image": "https://images.unsplash.com/photo-1513694203232-719a280e022f?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.690Z",
+      "updatedAt": "2026-12-29T15:28:57.690Z"
+    },
+    {
+      "_id": "660000000000000000000614",
+      "name": "Footwear Essentials",
+      "slug": "footwear-essentials",
+      "categoryId": "660000000000000000000507",
+      "category": "660000000000000000000507",
+      "description": "Sneakers, loafers & artisanal shoes",
+      "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.709Z",
+      "updatedAt": "2026-12-29T15:28:57.709Z"
+    },
+    {
+      "_id": "660000000000000000000615",
+      "name": "Bags & Luggage Essentials",
+      "slug": "bags-luggage-essentials",
+      "categoryId": "660000000000000000000508",
+      "category": "660000000000000000000508",
+      "description": "Totes, crossbodies & travel gear",
+      "image": "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.736Z",
+      "updatedAt": "2026-12-29T15:28:57.736Z"
+    },
+    {
+      "_id": "660000000000000000000616",
+      "name": "Jewellery Essentials",
+      "slug": "jewellery-essentials",
+      "categoryId": "660000000000000000000509",
+      "category": "660000000000000000000509",
+      "description": "Fine rings, bracelets & necklaces",
+      "image": "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.751Z",
+      "updatedAt": "2026-12-29T15:28:57.751Z"
+    },
+    {
+      "_id": "660000000000000000000617",
+      "name": "Fragrances Essentials",
+      "slug": "fragrances-essentials",
+      "categoryId": "660000000000000000000510",
+      "category": "660000000000000000000510",
+      "description": "Signature eau de parfum & colognes",
+      "image": "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.771Z",
+      "updatedAt": "2026-12-29T15:28:57.771Z"
+    },
+    {
+      "_id": "660000000000000000000618",
+      "name": "Fitness & Sports Essentials",
+      "slug": "fitness-sports-essentials",
+      "categoryId": "660000000000000000000511",
+      "category": "660000000000000000000511",
+      "description": "Activewear, gear & wellness essentials",
+      "image": "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.790Z",
+      "updatedAt": "2026-12-29T15:28:57.790Z"
+    },
+    {
+      "_id": "660000000000000000000619",
+      "name": "Kids & Baby Essentials",
+      "slug": "kids-baby-essentials",
+      "categoryId": "660000000000000000000512",
+      "category": "660000000000000000000512",
+      "description": "Playful apparel, toys & nursery picks",
+      "image": "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.807Z",
+      "updatedAt": "2026-12-29T15:28:57.807Z"
+    },
+    {
+      "_id": "660000000000000000000620",
+      "name": "Books & Stationery Essentials",
+      "slug": "books-stationery-essentials",
+      "categoryId": "660000000000000000000513",
+      "category": "660000000000000000000513",
+      "description": "Curated reads, journals & desk tools",
+      "image": "https://images.unsplash.com/photo-1512820790803-83ca734da794?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.824Z",
+      "updatedAt": "2026-12-29T15:28:57.824Z"
+    },
+    {
+      "_id": "660000000000000000000621",
+      "name": "Eyewear Essentials",
+      "slug": "eyewear-essentials",
+      "categoryId": "660000000000000000000514",
+      "category": "660000000000000000000514",
+      "description": "Polarized sunglasses & optical frames",
+      "image": "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:57.840Z",
+      "updatedAt": "2026-12-29T15:28:57.840Z"
+    }
+  ],
+  "products": [
+    {
+      "_id": "660000000000000000000701",
+      "vendorId": "660000000000000000000201",
+      "name": "Chronomaster Heritage Automatic",
+      "brand": "Maison Royale",
+      "shortDescription": "Sapphire crystal Swiss automatic chronograph",
+      "description": "Crafted with 316L brushed steel and sapphire glass.",
+      "categoryId": "660000000000000000000501",
+      "subCategoryId": "660000000000000000000601",
+      "isFeatured": true,
+      "isLuxury": true,
+      "luxuryStatus": "approved",
+      "gender": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 42,
+      "createdAt": "2026-12-29T15:28:57.848Z",
+      "updatedAt": "2026-12-29T15:28:57.848Z"
+    },
+    {
+      "_id": "660000000000000000000702",
+      "vendorId": "660000000000000000000201",
+      "name": "Cashmere Tailored Overcoat",
+      "brand": "Atelier Noir",
+      "shortDescription": "Classic double-breasted wool-cashmere coat",
+      "description": "Everyday classic luxury outerwear.",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 28,
+      "createdAt": "2026-12-29T15:28:57.864Z",
+      "updatedAt": "2026-12-29T15:28:57.864Z"
+    },
+    {
+      "_id": "660000000000000000000703",
+      "vendorId": "660000000000000000000201",
+      "name": "Classic Leather Chronograph",
+      "brand": "Everkart Studio",
+      "shortDescription": "Everyday stainless steel & Italian leather watch",
+      "description": "Versatile classic timepiece for daily wear.",
+      "categoryId": "660000000000000000000501",
+      "subCategoryId": "660000000000000000000601",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 35,
+      "createdAt": "2026-12-29T15:28:57.883Z",
+      "updatedAt": "2026-12-29T15:28:57.883Z"
+    },
+    {
+      "_id": "660000000000000000000704",
+      "vendorId": "660000000000000000000201",
+      "name": "Minimalist Unisex Weekender Tote",
+      "brand": "Everkart Essentials",
+      "shortDescription": "Water-resistant canvas & leather trim tote",
+      "description": "Designed for everyday travel and work.",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 51,
+      "createdAt": "2026-12-29T15:28:57.901Z",
+      "updatedAt": "2026-12-29T15:28:57.901Z"
+    },
+    {
+      "_id": "660000000000000000000705",
+      "vendorId": "660000000000000000000201",
+      "name": "Merino Wool Crewneck Sweater",
+      "brand": "Everkart Studio",
+      "shortDescription": "Fine-knit breathable merino pullover",
+      "description": "Fine-knit breathable merino pullover",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 20,
+      "createdAt": "2026-12-29T15:28:57.927Z",
+      "updatedAt": "2026-12-29T15:28:57.927Z"
+    },
+    {
+      "_id": "660000000000000000000706",
+      "vendorId": "660000000000000000000201",
+      "name": "Silk Pleated Midi Dress",
+      "brand": "Atelier Noir",
+      "shortDescription": "Fluid silhouette satin-finish midi dress",
+      "description": "Fluid silhouette satin-finish midi dress",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 25,
+      "createdAt": "2026-12-29T15:28:57.945Z",
+      "updatedAt": "2026-12-29T15:28:57.945Z"
+    },
+    {
+      "_id": "660000000000000000000707",
+      "vendorId": "660000000000000000000201",
+      "name": "Wireless Noise-Cancelling Headphones",
+      "brand": "SoundCore Pro",
+      "shortDescription": "40-hour battery studio wireless headphones",
+      "description": "40-hour battery studio wireless headphones",
+      "categoryId": "660000000000000000000501",
+      "subCategoryId": "660000000000000000000601",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 30,
+      "createdAt": "2026-12-29T15:28:57.961Z",
+      "updatedAt": "2026-12-29T15:28:57.961Z"
+    },
+    {
+      "_id": "660000000000000000000708",
+      "vendorId": "660000000000000000000201",
+      "name": "Polarized Aviator Sunglasses",
+      "brand": "Optica Milan",
+      "shortDescription": "Lightweight titanium frame UV400 lenses",
+      "description": "Lightweight titanium frame UV400 lenses",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 35,
+      "createdAt": "2026-12-29T15:28:57.978Z",
+      "updatedAt": "2026-12-29T15:28:57.978Z"
+    },
+    {
+      "_id": "660000000000000000000709",
+      "vendorId": "660000000000000000000201",
+      "name": "Urban Running Sneakers",
+      "brand": "StrideLab",
+      "shortDescription": "Cushioned knit upper everyday trainers",
+      "description": "Cushioned knit upper everyday trainers",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 40,
+      "createdAt": "2026-12-29T15:28:57.997Z",
+      "updatedAt": "2026-12-29T15:28:57.997Z"
+    },
+    {
+      "_id": "660000000000000000000710",
+      "vendorId": "660000000000000000000201",
+      "name": "Botanical Glow Facial Serum",
+      "brand": "Lumiere Botanics",
+      "shortDescription": "Vitamin C + hyaluronic brightening serum",
+      "description": "Vitamin C + hyaluronic brightening serum",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 45,
+      "createdAt": "2026-12-29T15:28:58.016Z",
+      "updatedAt": "2026-12-29T15:28:58.016Z"
+    },
+    {
+      "_id": "660000000000000000000711",
+      "vendorId": "660000000000000000000201",
+      "name": "Minimalist Ceramic Table Lamp",
+      "brand": "Nordic Home",
+      "shortDescription": "Warm ambient linen-shade bedside lamp",
+      "description": "Warm ambient linen-shade bedside lamp",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 50,
+      "createdAt": "2026-12-29T15:28:58.034Z",
+      "updatedAt": "2026-12-29T15:28:58.034Z"
+    },
+    {
+      "_id": "660000000000000000000712",
+      "vendorId": "660000000000000000000201",
+      "name": "Artisan Leather Crossbody Bag",
+      "brand": "Maison Royale",
+      "shortDescription": "Full-grain pebbled leather everyday sling",
+      "description": "Full-grain pebbled leather everyday sling",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 55,
+      "createdAt": "2026-12-29T15:28:58.054Z",
+      "updatedAt": "2026-12-29T15:28:58.054Z"
+    },
+    {
+      "_id": "660000000000000000000713",
+      "vendorId": "660000000000000000000201",
+      "name": "Smart Fitness Watch Series 5",
+      "brand": "PulseTech",
+      "shortDescription": "AMOLED display with heart-rate & GPS",
+      "description": "AMOLED display with heart-rate & GPS",
+      "categoryId": "660000000000000000000501",
+      "subCategoryId": "660000000000000000000601",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 60,
+      "createdAt": "2026-12-29T15:28:58.073Z",
+      "updatedAt": "2026-12-29T15:28:58.073Z"
+    },
+    {
+      "_id": "660000000000000000000714",
+      "vendorId": "660000000000000000000201",
+      "name": "Amber & Cedarwood Eau de Parfum",
+      "brand": "Scent Atelier",
+      "shortDescription": "Long-lasting woody amber signature scent",
+      "description": "Long-lasting woody amber signature scent",
+      "categoryId": "660000000000000000000502",
+      "subCategoryId": "660000000000000000000602",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 65,
+      "createdAt": "2026-12-29T15:28:58.095Z",
+      "updatedAt": "2026-12-29T15:28:58.095Z"
+    },
+    {
+      "_id": "660000000000000000000720",
+      "vendorId": "660000000000000000000201",
+      "name": "Tailored Linen Resort Shirt",
+      "brand": "Everkart Studio",
+      "shortDescription": "Breathable European flax linen button-down shirt",
+      "description": "Breathable European flax linen button-down shirt",
+      "categoryId": "660000000000000000000503",
+      "subCategoryId": "660000000000000000000610",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 15,
+      "createdAt": "2026-12-29T15:28:58.113Z",
+      "updatedAt": "2026-12-29T15:28:58.113Z"
+    },
+    {
+      "_id": "660000000000000000000721",
+      "vendorId": "660000000000000000000201",
+      "name": "Pleated Satin Wrap Blouse",
+      "brand": "Atelier Noir",
+      "shortDescription": "Fluid drape satin blouse for work & evening",
+      "description": "Fluid drape satin blouse for work & evening",
+      "categoryId": "660000000000000000000503",
+      "subCategoryId": "660000000000000000000610",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 18,
+      "createdAt": "2026-12-29T15:28:58.132Z",
+      "updatedAt": "2026-12-29T15:28:58.132Z"
+    },
+    {
+      "_id": "660000000000000000000722",
+      "vendorId": "660000000000000000000201",
+      "name": "Studio ANC Wireless Headphones",
+      "brand": "SoundCore Pro",
+      "shortDescription": "Active noise cancellation with 45-hour battery",
+      "description": "Active noise cancellation with 45-hour battery",
+      "categoryId": "660000000000000000000504",
+      "subCategoryId": "660000000000000000000611",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 21,
+      "createdAt": "2026-12-29T15:28:58.148Z",
+      "updatedAt": "2026-12-29T15:28:58.148Z"
+    },
+    {
+      "_id": "660000000000000000000723",
+      "vendorId": "660000000000000000000201",
+      "name": "Compact Mechanical Keyboard",
+      "brand": "KeyCraft",
+      "shortDescription": "Wireless aluminum 75% tactile mechanical keyboard",
+      "description": "Wireless aluminum 75% tactile mechanical keyboard",
+      "categoryId": "660000000000000000000504",
+      "subCategoryId": "660000000000000000000611",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 24,
+      "createdAt": "2026-12-29T15:28:58.167Z",
+      "updatedAt": "2026-12-29T15:28:58.167Z"
+    },
+    {
+      "_id": "660000000000000000000724",
+      "vendorId": "660000000000000000000201",
+      "name": "Velvet Matte Lip & Cheek Set",
+      "brand": "Lumiere Botanics",
+      "shortDescription": "Hydrating long-wear pigments in rosewood & berry",
+      "description": "Hydrating long-wear pigments in rosewood & berry",
+      "categoryId": "660000000000000000000505",
+      "subCategoryId": "660000000000000000000612",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 27,
+      "createdAt": "2026-12-29T15:28:58.183Z",
+      "updatedAt": "2026-12-29T15:28:58.183Z"
+    },
+    {
+      "_id": "660000000000000000000725",
+      "vendorId": "660000000000000000000201",
+      "name": "Niacinamide Radiance Face Serum",
+      "brand": "PureDerm",
+      "shortDescription": "10% Niacinamide + Zinc pore-refining daily serum",
+      "description": "10% Niacinamide + Zinc pore-refining daily serum",
+      "categoryId": "660000000000000000000505",
+      "subCategoryId": "660000000000000000000612",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 30,
+      "createdAt": "2026-12-29T15:28:58.200Z",
+      "updatedAt": "2026-12-29T15:28:58.200Z"
+    },
+    {
+      "_id": "660000000000000000000726",
+      "vendorId": "660000000000000000000201",
+      "name": "Nordic Ceramic Table Lamp",
+      "brand": "Nordic Home",
+      "shortDescription": "Matte ceramic base with warm linen diffuser shade",
+      "description": "Matte ceramic base with warm linen diffuser shade",
+      "categoryId": "660000000000000000000506",
+      "subCategoryId": "660000000000000000000613",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 33,
+      "createdAt": "2026-12-29T15:28:58.217Z",
+      "updatedAt": "2026-12-29T15:28:58.217Z"
+    },
+    {
+      "_id": "660000000000000000000727",
+      "vendorId": "660000000000000000000201",
+      "name": "Handwoven Cotton Throw Blanket",
+      "brand": "Loom & Hearth",
+      "shortDescription": "Soft organic cotton textured sofa throw",
+      "description": "Soft organic cotton textured sofa throw",
+      "categoryId": "660000000000000000000506",
+      "subCategoryId": "660000000000000000000613",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 36,
+      "createdAt": "2026-12-29T15:28:58.233Z",
+      "updatedAt": "2026-12-29T15:28:58.233Z"
+    },
+    {
+      "_id": "660000000000000000000728",
+      "vendorId": "660000000000000000000201",
+      "name": "AeroKnit Performance Sneakers",
+      "brand": "StrideLab",
+      "shortDescription": "Lightweight responsive foam everyday trainers",
+      "description": "Lightweight responsive foam everyday trainers",
+      "categoryId": "660000000000000000000507",
+      "subCategoryId": "660000000000000000000614",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 39,
+      "createdAt": "2026-12-29T15:28:58.254Z",
+      "updatedAt": "2026-12-29T15:28:58.254Z"
+    },
+    {
+      "_id": "660000000000000000000729",
+      "vendorId": "660000000000000000000201",
+      "name": "Classic White Court Sneakers",
+      "brand": "Veloce",
+      "shortDescription": "Full-grain leather minimalist low-top sneakers",
+      "description": "Full-grain leather minimalist low-top sneakers",
+      "categoryId": "660000000000000000000507",
+      "subCategoryId": "660000000000000000000614",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 42,
+      "createdAt": "2026-12-29T15:28:58.275Z",
+      "updatedAt": "2026-12-29T15:28:58.275Z"
+    },
+    {
+      "_id": "660000000000000000000730",
+      "vendorId": "660000000000000000000201",
+      "name": "Structured Leather Crossbody Bag",
+      "brand": "Maison Royale",
+      "shortDescription": "Pebbled calfskin crossbody with gold-tone clasp",
+      "description": "Pebbled calfskin crossbody with gold-tone clasp",
+      "categoryId": "660000000000000000000508",
+      "subCategoryId": "660000000000000000000615",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 45,
+      "createdAt": "2026-12-29T15:28:58.296Z",
+      "updatedAt": "2026-12-29T15:28:58.296Z"
+    },
+    {
+      "_id": "660000000000000000000731",
+      "vendorId": "660000000000000000000201",
+      "name": "Canvas & Leather Travel Duffel",
+      "brand": "Everkart Essentials",
+      "shortDescription": "Cabin-sized weekender duffel with laptop sleeve",
+      "description": "Cabin-sized weekender duffel with laptop sleeve",
+      "categoryId": "660000000000000000000508",
+      "subCategoryId": "660000000000000000000615",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 48,
+      "createdAt": "2026-12-29T15:28:58.315Z",
+      "updatedAt": "2026-12-29T15:28:58.315Z"
+    },
+    {
+      "_id": "660000000000000000000732",
+      "vendorId": "660000000000000000000201",
+      "name": "18k Vermeil Pendant Necklace",
+      "brand": "Aurelia Fine",
+      "shortDescription": "Delicate gold-vermeil chain with minimalist pendant",
+      "description": "Delicate gold-vermeil chain with minimalist pendant",
+      "categoryId": "660000000000000000000509",
+      "subCategoryId": "660000000000000000000616",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 51,
+      "createdAt": "2026-12-29T15:28:58.335Z",
+      "updatedAt": "2026-12-29T15:28:58.335Z"
+    },
+    {
+      "_id": "660000000000000000000733",
+      "vendorId": "660000000000000000000201",
+      "name": "Sterling Silver Signet Ring",
+      "brand": "Aurelia Fine",
+      "shortDescription": "925 sterling silver brushed-finish band ring",
+      "description": "925 sterling silver brushed-finish band ring",
+      "categoryId": "660000000000000000000509",
+      "subCategoryId": "660000000000000000000616",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 54,
+      "createdAt": "2026-12-29T15:28:58.354Z",
+      "updatedAt": "2026-12-29T15:28:58.354Z"
+    },
+    {
+      "_id": "660000000000000000000734",
+      "vendorId": "660000000000000000000201",
+      "name": "Noir Oud Eau de Parfum 100ml",
+      "brand": "Scent Atelier",
+      "shortDescription": "Smoky oud, saffron & warm sandalwood blend",
+      "description": "Smoky oud, saffron & warm sandalwood blend",
+      "categoryId": "660000000000000000000510",
+      "subCategoryId": "660000000000000000000617",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "male",
+      "type": "male",
+      "images": [
+        "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 57,
+      "createdAt": "2026-12-29T15:28:58.374Z",
+      "updatedAt": "2026-12-29T15:28:58.374Z"
+    },
+    {
+      "_id": "660000000000000000000735",
+      "vendorId": "660000000000000000000201",
+      "name": "Rose & Bergamot Mist 75ml",
+      "brand": "Scent Atelier",
+      "shortDescription": "Fresh Damask rose with sparkling Italian bergamot",
+      "description": "Fresh Damask rose with sparkling Italian bergamot",
+      "categoryId": "660000000000000000000510",
+      "subCategoryId": "660000000000000000000617",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "female",
+      "type": "female",
+      "images": [
+        "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 60,
+      "createdAt": "2026-12-29T15:28:58.394Z",
+      "updatedAt": "2026-12-29T15:28:58.394Z"
+    },
+    {
+      "_id": "660000000000000000000736",
+      "vendorId": "660000000000000000000201",
+      "name": "Pro Grip Non-Slip Yoga Mat",
+      "brand": "ApexFit",
+      "shortDescription": "6mm natural rubber alignment mat with carry strap",
+      "description": "6mm natural rubber alignment mat with carry strap",
+      "categoryId": "660000000000000000000511",
+      "subCategoryId": "660000000000000000000618",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 63,
+      "createdAt": "2026-12-29T15:28:58.413Z",
+      "updatedAt": "2026-12-29T15:28:58.413Z"
+    },
+    {
+      "_id": "660000000000000000000737",
+      "vendorId": "660000000000000000000201",
+      "name": "Insulated Stainless Gym Flask",
+      "brand": "ApexFit",
+      "shortDescription": "Double-wall 1L bottle keeps drinks cold 24 hours",
+      "description": "Double-wall 1L bottle keeps drinks cold 24 hours",
+      "categoryId": "660000000000000000000511",
+      "subCategoryId": "660000000000000000000618",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 66,
+      "createdAt": "2026-12-29T15:28:58.433Z",
+      "updatedAt": "2026-12-29T15:28:58.433Z"
+    },
+    {
+      "_id": "660000000000000000000738",
+      "vendorId": "660000000000000000000201",
+      "name": "Organic Cotton Baby Romper Set",
+      "brand": "LittleCloud",
+      "shortDescription": "Ultra-soft GOTS certified organic cotton 3-pack",
+      "description": "Ultra-soft GOTS certified organic cotton 3-pack",
+      "categoryId": "660000000000000000000512",
+      "subCategoryId": "660000000000000000000619",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 69,
+      "createdAt": "2026-12-29T15:28:58.454Z",
+      "updatedAt": "2026-12-29T15:28:58.454Z"
+    },
+    {
+      "_id": "660000000000000000000739",
+      "vendorId": "660000000000000000000201",
+      "name": "Wooden Montessori Activity Kit",
+      "brand": "LittleCloud",
+      "shortDescription": "Non-toxic beechwood learning blocks & sorter",
+      "description": "Non-toxic beechwood learning blocks & sorter",
+      "categoryId": "660000000000000000000512",
+      "subCategoryId": "660000000000000000000619",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 72,
+      "createdAt": "2026-12-29T15:28:58.477Z",
+      "updatedAt": "2026-12-29T15:28:58.477Z"
+    },
+    {
+      "_id": "660000000000000000000740",
+      "vendorId": "660000000000000000000201",
+      "name": "Hardcover Linen Dot-Grid Journal",
+      "brand": "PaperCraft",
+      "shortDescription": "120gsm fountain-pen friendly ivory paper notebook",
+      "description": "120gsm fountain-pen friendly ivory paper notebook",
+      "categoryId": "660000000000000000000513",
+      "subCategoryId": "660000000000000000000620",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 75,
+      "createdAt": "2026-12-29T15:28:58.493Z",
+      "updatedAt": "2026-12-29T15:28:58.493Z"
+    },
+    {
+      "_id": "660000000000000000000741",
+      "vendorId": "660000000000000000000201",
+      "name": "Brass & Matte Desk Pen Set",
+      "brand": "PaperCraft",
+      "shortDescription": "Weighted precision rollerball pen with gift case",
+      "description": "Weighted precision rollerball pen with gift case",
+      "categoryId": "660000000000000000000513",
+      "subCategoryId": "660000000000000000000620",
+      "isFeatured": true,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 78,
+      "createdAt": "2026-12-29T15:28:58.510Z",
+      "updatedAt": "2026-12-29T15:28:58.510Z"
+    },
+    {
+      "_id": "660000000000000000000742",
+      "vendorId": "660000000000000000000201",
+      "name": "Classic Tortoise Polarized Shades",
+      "brand": "Optica Milan",
+      "shortDescription": "Acetate frame with anti-glare polarized lenses",
+      "description": "Acetate frame with anti-glare polarized lenses",
+      "categoryId": "660000000000000000000514",
+      "subCategoryId": "660000000000000000000621",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 81,
+      "createdAt": "2026-12-29T15:28:58.526Z",
+      "updatedAt": "2026-12-29T15:28:58.526Z"
+    },
+    {
+      "_id": "660000000000000000000743",
+      "vendorId": "660000000000000000000201",
+      "name": "Blue-Light Titanium Opticals",
+      "brand": "Optica Milan",
+      "shortDescription": "Featherweight titanium frame for screen comfort",
+      "description": "Featherweight titanium frame for screen comfort",
+      "categoryId": "660000000000000000000514",
+      "subCategoryId": "660000000000000000000621",
+      "isFeatured": false,
+      "isLuxury": false,
+      "luxuryStatus": "none",
+      "gender": "other",
+      "type": "other",
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85"
+      ],
+      "status": "approved",
+      "isActive": true,
+      "soldCount": 84,
+      "createdAt": "2026-12-29T15:28:58.544Z",
+      "updatedAt": "2026-12-29T15:28:58.544Z"
+    }
+  ],
+  "variants": [
+    {
+      "_id": "660000000000000000000801",
+      "productId": "660000000000000000000701",
+      "value": "42mm Steel",
+      "weightUnit": "mm",
+      "attributes": {
+        "color": "Silver",
+        "strap": "Stainless Steel"
+      },
+      "mrp": 45000,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 15,
+      "images": [
+        "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800"
+      ],
+      "sku": "MR-CHR-42",
+      "createdAt": "2026-12-29T15:28:57.856Z",
+      "updatedAt": "2026-12-29T15:28:57.856Z"
+    },
+    {
+      "_id": "660000000000000000000802",
+      "productId": "660000000000000000000702",
+      "value": "M",
+      "weightUnit": "size",
+      "attributes": {
+        "color": "Camel",
+        "size": "M"
+      },
+      "mrp": 12000,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?w=800"
+      ],
+      "sku": "AN-COAT-M",
+      "createdAt": "2026-12-29T15:28:57.874Z",
+      "updatedAt": "2026-12-29T15:28:57.874Z"
+    },
+    {
+      "_id": "660000000000000000000803",
+      "productId": "660000000000000000000703",
+      "value": "40mm",
+      "weightUnit": "mm",
+      "attributes": {
+        "color": "Brown",
+        "strap": "Leather"
+      },
+      "mrp": 8500,
+      "discountType": "percentage",
+      "discountValue": 20,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1522312346375-d1a52e2b99b3?w=800"
+      ],
+      "sku": "EK-WCH-40",
+      "createdAt": "2026-12-29T15:28:57.893Z",
+      "updatedAt": "2026-12-29T15:28:57.893Z"
+    },
+    {
+      "_id": "660000000000000000000804",
+      "productId": "660000000000000000000704",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {
+        "color": "Navy"
+      },
+      "mrp": 4999,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 40,
+      "images": [
+        "https://images.unsplash.com/photo-1548036328-c9fa89d128fa?w=800"
+      ],
+      "sku": "EK-TOTE-01",
+      "createdAt": "2026-12-29T15:28:57.913Z",
+      "updatedAt": "2026-12-29T15:28:57.913Z"
+    },
+    {
+      "_id": "660000000000000000000810",
+      "productId": "660000000000000000000705",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 4499,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?w=800"
+      ],
+      "sku": "EK-SW-05",
+      "createdAt": "2026-12-29T15:28:57.936Z",
+      "updatedAt": "2026-12-29T15:28:57.936Z"
+    },
+    {
+      "_id": "660000000000000000000811",
+      "productId": "660000000000000000000706",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 6999,
+      "discountType": "percentage",
+      "discountValue": 20,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1595777457583-95e059d581b8?w=800"
+      ],
+      "sku": "EK-DR-06",
+      "createdAt": "2026-12-29T15:28:57.952Z",
+      "updatedAt": "2026-12-29T15:28:57.952Z"
+    },
+    {
+      "_id": "660000000000000000000812",
+      "productId": "660000000000000000000707",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 11999,
+      "discountType": "percentage",
+      "discountValue": 25,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800"
+      ],
+      "sku": "EK-HP-07",
+      "createdAt": "2026-12-29T15:28:57.970Z",
+      "updatedAt": "2026-12-29T15:28:57.970Z"
+    },
+    {
+      "_id": "660000000000000000000813",
+      "productId": "660000000000000000000708",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 3499,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?w=800"
+      ],
+      "sku": "EK-SG-08",
+      "createdAt": "2026-12-29T15:28:57.988Z",
+      "updatedAt": "2026-12-29T15:28:57.988Z"
+    },
+    {
+      "_id": "660000000000000000000814",
+      "productId": "660000000000000000000709",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 5999,
+      "discountType": "percentage",
+      "discountValue": 18,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800"
+      ],
+      "sku": "EK-SN-09",
+      "createdAt": "2026-12-29T15:28:58.007Z",
+      "updatedAt": "2026-12-29T15:28:58.007Z"
+    },
+    {
+      "_id": "660000000000000000000815",
+      "productId": "660000000000000000000710",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 2299,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800"
+      ],
+      "sku": "EK-SR-10",
+      "createdAt": "2026-12-29T15:28:58.026Z",
+      "updatedAt": "2026-12-29T15:28:58.026Z"
+    },
+    {
+      "_id": "660000000000000000000816",
+      "productId": "660000000000000000000711",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 3999,
+      "discountType": "percentage",
+      "discountValue": 12,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800"
+      ],
+      "sku": "EK-LP-11",
+      "createdAt": "2026-12-29T15:28:58.045Z",
+      "updatedAt": "2026-12-29T15:28:58.045Z"
+    },
+    {
+      "_id": "660000000000000000000817",
+      "productId": "660000000000000000000712",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 7499,
+      "discountType": "percentage",
+      "discountValue": 20,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?w=800"
+      ],
+      "sku": "EK-BG-12",
+      "createdAt": "2026-12-29T15:28:58.064Z",
+      "updatedAt": "2026-12-29T15:28:58.064Z"
+    },
+    {
+      "_id": "660000000000000000000818",
+      "productId": "660000000000000000000713",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 8999,
+      "discountType": "percentage",
+      "discountValue": 22,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1579586337278-3befd40fd17a?w=800"
+      ],
+      "sku": "EK-SW-13",
+      "createdAt": "2026-12-29T15:28:58.084Z",
+      "updatedAt": "2026-12-29T15:28:58.084Z"
+    },
+    {
+      "_id": "660000000000000000000819",
+      "productId": "660000000000000000000714",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 4599,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 30,
+      "images": [
+        "https://images.unsplash.com/photo-1594035910387-fea47794261f?w=800"
+      ],
+      "sku": "EK-PF-14",
+      "createdAt": "2026-12-29T15:28:58.104Z",
+      "updatedAt": "2026-12-29T15:28:58.104Z"
+    },
+    {
+      "_id": "660000000000000000000820",
+      "productId": "660000000000000000000720",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 3299,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-20",
+      "createdAt": "2026-12-29T15:28:58.123Z",
+      "updatedAt": "2026-12-29T15:28:58.123Z"
+    },
+    {
+      "_id": "660000000000000000000821",
+      "productId": "660000000000000000000721",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 3899,
+      "discountType": "percentage",
+      "discountValue": 18,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1485968579580-b6d095142e6e?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-21",
+      "createdAt": "2026-12-29T15:28:58.140Z",
+      "updatedAt": "2026-12-29T15:28:58.140Z"
+    },
+    {
+      "_id": "660000000000000000000822",
+      "productId": "660000000000000000000722",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 12999,
+      "discountType": "percentage",
+      "discountValue": 20,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-22",
+      "createdAt": "2026-12-29T15:28:58.158Z",
+      "updatedAt": "2026-12-29T15:28:58.158Z"
+    },
+    {
+      "_id": "660000000000000000000823",
+      "productId": "660000000000000000000723",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 7999,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1587829741301-dc798b83add3?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-23",
+      "createdAt": "2026-12-29T15:28:58.175Z",
+      "updatedAt": "2026-12-29T15:28:58.175Z"
+    },
+    {
+      "_id": "660000000000000000000824",
+      "productId": "660000000000000000000724",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 2499,
+      "discountType": "percentage",
+      "discountValue": 12,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1596462502278-27bfdc403348?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-24",
+      "createdAt": "2026-12-29T15:28:58.192Z",
+      "updatedAt": "2026-12-29T15:28:58.192Z"
+    },
+    {
+      "_id": "660000000000000000000825",
+      "productId": "660000000000000000000725",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 1899,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-25",
+      "createdAt": "2026-12-29T15:28:58.209Z",
+      "updatedAt": "2026-12-29T15:28:58.209Z"
+    },
+    {
+      "_id": "660000000000000000000826",
+      "productId": "660000000000000000000726",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 4299,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-26",
+      "createdAt": "2026-12-29T15:28:58.226Z",
+      "updatedAt": "2026-12-29T15:28:58.226Z"
+    },
+    {
+      "_id": "660000000000000000000827",
+      "productId": "660000000000000000000727",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 2999,
+      "discountType": "percentage",
+      "discountValue": 20,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1513694203232-719a280e022f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-27",
+      "createdAt": "2026-12-29T15:28:58.243Z",
+      "updatedAt": "2026-12-29T15:28:58.243Z"
+    },
+    {
+      "_id": "660000000000000000000828",
+      "productId": "660000000000000000000728",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 6499,
+      "discountType": "percentage",
+      "discountValue": 20,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-28",
+      "createdAt": "2026-12-29T15:28:58.265Z",
+      "updatedAt": "2026-12-29T15:28:58.265Z"
+    },
+    {
+      "_id": "660000000000000000000829",
+      "productId": "660000000000000000000729",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 5499,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1560769629-975ec94e6a86?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-29",
+      "createdAt": "2026-12-29T15:28:58.285Z",
+      "updatedAt": "2026-12-29T15:28:58.285Z"
+    },
+    {
+      "_id": "660000000000000000000830",
+      "productId": "660000000000000000000730",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 7999,
+      "discountType": "percentage",
+      "discountValue": 18,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-30",
+      "createdAt": "2026-12-29T15:28:58.305Z",
+      "updatedAt": "2026-12-29T15:28:58.305Z"
+    },
+    {
+      "_id": "660000000000000000000831",
+      "productId": "660000000000000000000731",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 6999,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-31",
+      "createdAt": "2026-12-29T15:28:58.325Z",
+      "updatedAt": "2026-12-29T15:28:58.325Z"
+    },
+    {
+      "_id": "660000000000000000000832",
+      "productId": "660000000000000000000732",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 5299,
+      "discountType": "percentage",
+      "discountValue": 12,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1599643478518-a784e5dc4c8f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-32",
+      "createdAt": "2026-12-29T15:28:58.344Z",
+      "updatedAt": "2026-12-29T15:28:58.344Z"
+    },
+    {
+      "_id": "660000000000000000000833",
+      "productId": "660000000000000000000733",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 3999,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1605100804763-247f67b3557e?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-33",
+      "createdAt": "2026-12-29T15:28:58.365Z",
+      "updatedAt": "2026-12-29T15:28:58.365Z"
+    },
+    {
+      "_id": "660000000000000000000834",
+      "productId": "660000000000000000000734",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 5499,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1594035910387-fea47794261f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-34",
+      "createdAt": "2026-12-29T15:28:58.383Z",
+      "updatedAt": "2026-12-29T15:28:58.383Z"
+    },
+    {
+      "_id": "660000000000000000000835",
+      "productId": "660000000000000000000735",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 4299,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1541643600914-78b084683601?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-35",
+      "createdAt": "2026-12-29T15:28:58.404Z",
+      "updatedAt": "2026-12-29T15:28:58.404Z"
+    },
+    {
+      "_id": "660000000000000000000836",
+      "productId": "660000000000000000000736",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 2799,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-36",
+      "createdAt": "2026-12-29T15:28:58.422Z",
+      "updatedAt": "2026-12-29T15:28:58.422Z"
+    },
+    {
+      "_id": "660000000000000000000837",
+      "productId": "660000000000000000000737",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 1499,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-37",
+      "createdAt": "2026-12-29T15:28:58.443Z",
+      "updatedAt": "2026-12-29T15:28:58.443Z"
+    },
+    {
+      "_id": "660000000000000000000838",
+      "productId": "660000000000000000000738",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 1999,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1515488042361-ee00e0ddd4e4?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-38",
+      "createdAt": "2026-12-29T15:28:58.465Z",
+      "updatedAt": "2026-12-29T15:28:58.465Z"
+    },
+    {
+      "_id": "660000000000000000000839",
+      "productId": "660000000000000000000739",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 2499,
+      "discountType": "percentage",
+      "discountValue": 12,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1596461404969-9ae70f2830c1?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-39",
+      "createdAt": "2026-12-29T15:28:58.485Z",
+      "updatedAt": "2026-12-29T15:28:58.485Z"
+    },
+    {
+      "_id": "660000000000000000000840",
+      "productId": "660000000000000000000740",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 899,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1512820790803-83ca734da794?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-40",
+      "createdAt": "2026-12-29T15:28:58.502Z",
+      "updatedAt": "2026-12-29T15:28:58.502Z"
+    },
+    {
+      "_id": "660000000000000000000841",
+      "productId": "660000000000000000000741",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 1599,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-41",
+      "createdAt": "2026-12-29T15:28:58.517Z",
+      "updatedAt": "2026-12-29T15:28:58.517Z"
+    },
+    {
+      "_id": "660000000000000000000842",
+      "productId": "660000000000000000000742",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 3699,
+      "discountType": "percentage",
+      "discountValue": 15,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-42",
+      "createdAt": "2026-12-29T15:28:58.535Z",
+      "updatedAt": "2026-12-29T15:28:58.535Z"
+    },
+    {
+      "_id": "660000000000000000000843",
+      "productId": "660000000000000000000743",
+      "value": "Standard",
+      "weightUnit": "unit",
+      "attributes": {},
+      "mrp": 4199,
+      "discountType": "percentage",
+      "discountValue": 10,
+      "stock": 25,
+      "images": [
+        "https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=900&q=85"
+      ],
+      "sku": "EK-CAT-43",
+      "createdAt": "2026-12-29T15:28:58.553Z",
+      "updatedAt": "2026-12-29T15:28:58.553Z"
+    }
+  ],
+  "banners": [
+    {
+      "_id": "660000000000000000000901",
+      "title": "Classic Season Edit",
+      "subtitle": "Up to 30% off curated essentials",
+      "type": "classic",
+      "image": "https://images.unsplash.com/photo-1441986300917-64674bd600d8?w=1200",
+      "sortOrder": 1,
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:58.562Z",
+      "updatedAt": "2026-12-29T15:28:58.562Z"
+    },
+    {
+      "_id": "660000000000000000000902",
+      "title": "The Luxury Vault",
+      "subtitle": "Haute Horlogerie & Atelier Pieces",
+      "type": "luxury",
+      "image": "https://images.unsplash.com/photo-1547996160-81dfa63595aa?w=1200",
+      "sortOrder": 1,
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:58.575Z",
+      "updatedAt": "2026-12-29T15:28:58.575Z"
+    }
+  ],
+  "luxuryAds": [
+    {
+      "_id": "660000000000000000000951",
+      "title": "Atelier Heritage Showcase",
+      "mediaType": "image",
+      "mediaUrl": "https://images.unsplash.com/photo-1509941943102-10c232535736?w=1200",
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:58.582Z",
+      "updatedAt": "2026-12-29T15:28:58.582Z"
+    }
+  ],
+  "addresses": [],
+  "wishlists": [],
+  "carts": [],
+  "orders": [],
+  "subOrders": [],
+  "shipments": [],
+  "vendorOrders": [],
+  "reviews": [],
+  "refunds": [],
+  "supportTickets": [],
+  "transactions": [],
+  "wallets": [
+    {
+      "_id": "d6ddba9eef485577d77d9ff3",
+      "ownerType": "vendor",
+      "ownerId": "660000000000000000000201",
+      "balance": 0,
+      "pendingBalance": 0,
+      "totalEarned": 0,
+      "totalWithdrawn": 0,
+      "currency": "INR",
+      "createdAt": "2026-12-29T15:28:57.549Z",
+      "updatedAt": "2026-12-29T15:28:57.549Z"
+    },
+    {
+      "_id": "00835c70bcd5c7947c4acb2a",
+      "ownerType": "user",
+      "ownerId": "660000000000000000000301",
+      "balance": 0,
+      "pendingBalance": 0,
+      "totalEarned": 0,
+      "totalWithdrawn": 0,
+      "currency": "INR",
+      "createdAt": "2026-12-29T15:28:57.565Z",
+      "updatedAt": "2026-12-29T15:28:57.565Z"
+    },
+    {
+      "_id": "a77f4a4a7345c9bd686817af",
+      "ownerType": "influencer",
+      "ownerId": "660000000000000000000401",
+      "balance": 0,
+      "pendingBalance": 0,
+      "totalEarned": 0,
+      "totalWithdrawn": 0,
+      "currency": "INR",
+      "createdAt": "2026-12-29T15:28:57.583Z",
+      "updatedAt": "2026-12-29T15:28:57.583Z"
+    }
+  ],
+  "walletEntries": [],
+  "payouts": [],
+  "withdrawals": [],
+  "commissionRates": [
+    {
+      "_id": "660000000000000000000001",
+      "level": 1,
+      "percent": 5
+    },
+    {
+      "_id": "660000000000000000000002",
+      "level": 2,
+      "percent": 3
+    },
+    {
+      "_id": "660000000000000000000003",
+      "level": 3,
+      "percent": 2
+    }
+  ],
+  "commissions": [],
+  "tenders": [],
+  "influencerVideos": [],
+  "influencerClicks": [],
+  "influencerSales": [],
+  "coupons": [
+    {
+      "_id": "92c7d37d866f8d4114fd258f",
+      "code": "WELCOME10",
+      "discountType": "percentage",
+      "discountValue": 10,
+      "minOrderAmount": 500,
+      "maxDiscount": 2000,
+      "isActive": true,
+      "createdAt": "2026-12-29T15:28:58.591Z",
+      "updatedAt": "2026-12-29T15:28:58.591Z"
+    }
+  ],
+  "notifications": [],
+  "fcmTokens": [],
+  "otps": [],
+  "topProducts": [],
+  "settings": [
+    {
+      "_id": "660000000000000000000099",
+      "siteName": "Vendora Luxury & Classic",
+      "defaultCommissionPercent": 10,
+      "luxuryCommissionPercent": 15,
+      "autoPayoutEnabled": false,
+      "minWithdrawalAmount": 100,
+      "codEnabled": true,
+      "onlinePaymentEnabled": true,
+      "taxRate": 18,
+      "shippingCharge": 0,
+      "freeShippingAbove": 999
+    }
+  ]
+}

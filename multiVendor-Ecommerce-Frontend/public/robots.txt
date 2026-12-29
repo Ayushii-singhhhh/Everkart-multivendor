@@ -1,0 +1,29 @@
+User-agent: WhatsApp
+Allow: /customer/product/
+Allow: /product/
+Allow: /images/
+Allow: /
+
+User-agent: facebookexternalhit
+Allow: /customer/product/
+Allow: /product/
+Allow: /images/
+Allow: /
+
+User-agent: Twitterbot
+Allow: /customer/product/
+Allow: /product/
+Allow: /images/
+Allow: /
+
+User-agent: *
+Allow: /
+Disallow: /admin/
+Disallow: /subadmin/
+Disallow: /vendor/
+Disallow: /vender/
+Disallow: /customer/cart
+Disallow: /customer/checkout
+Disallow: /customer/payment
+Disallow: /customer/orders
+Disallow: /customer/profile
