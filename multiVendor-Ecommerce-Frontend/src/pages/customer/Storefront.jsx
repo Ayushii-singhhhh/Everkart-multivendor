@@ -78,7 +78,7 @@ export const Storefront = () => {
       <PromoBannerCarousel />
 
       {/* ================= Featured Products ================= */}
-      <section className="w-full bg-[#F5F7FB] py-6 border-none overflow-x-clip">
+      <section className="w-full bg-[#F5F7FB] pt-3 pb-6 border-none overflow-x-clip">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <ProductSlider
             title="Featured Products"

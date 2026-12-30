@@ -152,7 +152,7 @@ export const PromoBannerCarousel = () => {
 
   return (
     <section
-      className="w-full bg-[#F5F7FB] pt-4 pb-2 sm:pt-5 sm:pb-3 relative group"
+      className="w-full bg-[#F5F7FB] pt-4 pb-1 sm:pt-5 sm:pb-2 relative group"
       onMouseEnter={() => setIsPaused(true)}
       onMouseLeave={() => setIsPaused(false)}
     >
@@ -238,7 +238,7 @@ export const PromoBannerCarousel = () => {
         </div>
 
         {/* Dot Indicators */}
-        <div className="flex items-center justify-center gap-1.5 mt-3">
+        <div className="flex items-center justify-center gap-1.5 mt-2">
           {PROMO_BANNERS.map((banner, idx) => (
             <button
               key={banner.id}

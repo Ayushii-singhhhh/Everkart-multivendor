@@ -235,7 +235,8 @@ export const AppRoutes = () => {
             </ProtectedRoute>
           }
         />
-        <Route path="/luxury-store" element={<LuxuryStore />} />
+        {/* Luxury Storefront commented out */}
+        {/* <Route path="/luxury-store" element={<LuxuryStore />} /> */}
         <Route path="/luxury-bags" element={<LuxuryBags />} />
         <Route path="/gift-guide" element={<GiftGuide />} />
       </Route>
@@ -397,7 +398,7 @@ export const AppRoutes = () => {
             </ProtectedRoute>
           }
         />
-        <Route path="luxury-store" element={<LuxuryStore />} />
+        {/* <Route path="luxury-store" element={<LuxuryStore />} /> */}
         <Route path="luxury-bags" element={<LuxuryBags />} />
         <Route path="gift-guide" element={<GiftGuide />} />
       </Route>

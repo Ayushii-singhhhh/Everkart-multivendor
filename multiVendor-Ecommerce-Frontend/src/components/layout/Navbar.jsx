@@ -806,21 +806,21 @@ export const Navbar = () => {
 
       <div className="w-full px-3 sm:px-5 lg:px-10 py-1.5 flex items-center justify-between gap-2 sm:gap-3 lg:gap-5 bg-white max-w-full box-border">
         {/* Left: Brand Logo + Delivery Location */}
-        <div className="flex flex-col flex-shrink min-w-0 justify-center">
-          <Link to="/" aria-label="Everkart Home" className="flex flex-col group leading-none">
+        <div className="flex flex-col items-start justify-center flex-shrink-0 min-w-0">
+          <Link to="/" aria-label="Everkart Home" className="inline-flex flex-col group leading-none">
             <EverkartLogo variant="dark" size="sm" subtitle="Marketplace" className="!h-[36px] w-auto" />
           </Link>
 
-          {/* Delivery Location Selector */}
+          {/* Delivery Location Selector (aligned under "Everkart" starting at "E") */}
           <button
             type="button"
             onClick={() => setLocationModalOpen(true)}
-            className="hidden sm:flex items-center gap-1.5 text-[13px] font-medium text-text-secondary hover:text-prime-blue transition-colors group mt-0.5 text-left cursor-pointer"
+            className="flex items-center gap-1 ml-[50px] -mt-[4px] max-w-[calc(100%-50px)] text-[11px] leading-tight font-medium text-text-secondary hover:text-prime-blue transition-colors group text-left cursor-pointer"
             title="Choose delivery location"
             aria-label={`Delivery location: ${selectedLocation}`}
           >
-            <LocationPinIcon className={`w-3.5 h-3.5 text-prime-blue group-hover:text-prime-gold transition-colors flex-shrink-0`} />
-            <span className={`truncate max-w-[140px] lg:max-w-[160px] font-semibold transition-colors text-text-primary group-hover:text-prime-blue`}>
+            <LocationPinIcon className="w-3 h-3 text-prime-blue group-hover:text-prime-gold transition-colors flex-shrink-0" />
+            <span className="truncate font-semibold transition-colors text-text-primary group-hover:text-prime-blue">
               {selectedLocation}
             </span>
             <ChevronDown className="w-3 h-3 text-text-secondary group-hover:text-prime-blue transition-transform group-hover:translate-y-0.5 flex-shrink-0" />
@@ -856,8 +856,8 @@ export const Navbar = () => {
 
         {/* Right Side: Classic/Luxury Toggle, Language, Notifications, Wishlist, Cart (Drawer), Account, Mobile Hamburger */}
         <div className="flex items-center gap-1.5 sm:gap-2 flex-shrink-0">
-          {/* Classic / Luxury Store Mode Toggle */}
-          <StoreModeToggle isLuxuryPage={isLuxuryPage} />
+          {/* Classic / Luxury Store Mode Toggle (commented out) */}
+          {/* <StoreModeToggle isLuxuryPage={isLuxuryPage} /> */}
 
           {/* Platform Language Switcher (Right side of toggle) */}
           <div className="hidden sm:block shrink-0">
@@ -1382,6 +1382,7 @@ export const Navbar = () => {
                 >
                   Shop All
                 </Link>
+                {/* Luxury link commented out
                 <Link
                   to="/luxury-store"
                   onClick={() => setMobileMenuOpen(false)}
@@ -1394,6 +1395,7 @@ export const Navbar = () => {
                   <Sparkles className="w-3.5 h-3.5 text-[#D4AF37]" />
                   <span>Luxury</span>
                 </Link>
+                */}
                 <Link
                   to="/customer/categories?vertical=sale"
                   onClick={() => setMobileMenuOpen(false)}

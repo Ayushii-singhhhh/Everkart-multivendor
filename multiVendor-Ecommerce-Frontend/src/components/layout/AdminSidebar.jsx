@@ -1,5 +1,6 @@
 // src/components/layout/AdminSidebar.jsx
 import React, { useState } from 'react';
+import EverkartLogo from '../common/EverkartLogo';
 import { NavLink, useLocation } from 'react-router-dom';
 import {
   Box,
@@ -26,6 +27,8 @@ import {
   Flame,
   Gift,
   Ticket,
+  PanelLeftClose,
+  PanelLeftOpen,
 } from 'lucide-react';
 
 export const AdminSidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsMobileOpen }) => {
@@ -87,19 +90,35 @@ export const AdminSidebar = ({ isCollapsed, setIsCollapsed, isMobileOpen, setIsM
           isCollapsed ? 'w-20' : 'w-64'
         } ${isMobileOpen ? 'translate-x-0' : '-translate-x-full lg:translate-x-0'}`}
       >
+        {/* Desktop Collapse / Expand Toggle on the vertical divider line */}
+        <button
+          type="button"
+          onClick={() => setIsCollapsed && setIsCollapsed(!isCollapsed)}
+          aria-label={isCollapsed ? 'Open sidebar' : 'Close sidebar'}
+          title={isCollapsed ? 'Open sidebar' : 'Close sidebar'}
+          className="hidden lg:flex items-center justify-center w-7 h-7 rounded-full bg-white border border-[#EAE5DD] shadow-sm text-slate-600 hover:text-[#131A2E] hover:bg-slate-50 transition-colors cursor-pointer absolute -right-3.5 top-[18px] z-50"
+        >
+          {isCollapsed ? (
+            <PanelLeftOpen className="w-3.5 h-3.5" />
+          ) : (
+            <PanelLeftClose className="w-3.5 h-3.5" />
+          )}
+        </button>
+
         {/* Brand Header */}
         <div>
-          <div className="h-16 flex items-center px-5 border-b border-[#EAE5DD] justify-between bg-white">
-            <div className="flex items-center gap-3">
-              <div className="w-9 h-9 rounded-xl bg-[#131A2E] text-white flex items-center justify-center font-sans font-black text-lg shadow-sm border border-[#22B8E6]/40">
-                E
-              </div>
-              {!isCollapsed && (
-                <div>
-                  <span className="font-sans font-extrabold text-base text-[#131A2E] tracking-tight uppercase block leading-none">
-                    Everkart
-                  </span>
-                  <span className="text-[10px] tracking-widest text-[#1F5FD6] uppercase font-bold mt-0.5 block">
+          <div className={`h-16 flex items-center border-b border-[#EAE5DD] bg-white ${isCollapsed ? 'px-3 justify-center' : 'px-5 justify-between'}`}>
+            <div className="flex items-center gap-2.5">
+              {isCollapsed ? (
+                <img
+                  src="/images/everkart-icon.png"
+                  alt="Everkart"
+                  className="w-7 h-7 object-contain"
+                />
+              ) : (
+                <div className="flex flex-col">
+                  <EverkartLogo variant="dark" className="!h-[32px] w-auto" />
+                  <span className="text-[9.5px] tracking-widest text-[#1F5FD6] uppercase font-bold mt-0.5 block">
                     Admin Terminal
                   </span>
                 </div>

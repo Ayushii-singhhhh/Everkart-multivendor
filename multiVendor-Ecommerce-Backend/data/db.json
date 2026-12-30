@@ -12,6 +12,20 @@
       "status": "active",
       "createdAt": "2026-12-29T15:28:57.556Z",
       "updatedAt": "2026-12-29T15:28:57.556Z"
+    },
+    {
+      "_id": "f848b8eb8d08b19271eb4d5c",
+      "name": "Ayushi Singh",
+      "email": "user@gmail.com",
+      "phone": "9142448471",
+      "password": "$2a$10$/x5mxejtNi2PwmHXC313a.VcwWYbNv7j6l4rseITyA3SoUt52egJK",
+      "role": "user",
+      "referralCode": "USR300DAD",
+      "referredBy": null,
+      "kycStatus": "not_submitted",
+      "status": "active",
+      "createdAt": "2026-12-30T05:03:06.141Z",
+      "updatedAt": "2026-12-30T05:03:06.141Z"
     }
   ],
   "vendors": [
@@ -19,7 +33,7 @@
       "_id": "660000000000000000000201",
       "name": "Maison Royale",
       "businessName": "Maison Royale Atelier",
-      "email": "vendor@vendora.com",
+      "email": "vendor@gmail.com",
       "phone": "9876543212",
       "password": "$2a$10$u53cAo257PLA2qK10K/R3ebEdpQUVjGThZlwbaLKV5z8PIVhf01yS",
       "role": "vendor",
@@ -54,7 +68,7 @@
     {
       "_id": "660000000000000000000101",
       "name": "Super Admin",
-      "email": "admin@vendora.com",
+      "email": "admin@gmail.com",
       "phone": "9876543210",
       "password": "$2a$10$w5PAoygjRi/nIZ1NTlNBl.ECartyEhAemurBB1hycMHtaj7UBQp5i",
       "role": "admin",
@@ -67,7 +81,7 @@
     {
       "_id": "660000000000000000000102",
       "name": "Operations SubAdmin",
-      "email": "subadmin@vendora.com",
+      "email": "subadmin@gmail.com",
       "phone": "9876543211",
       "password": "$2a$10$w5PAoygjRi/nIZ1NTlNBl.ECartyEhAemurBB1hycMHtaj7UBQp5i",
       "role": "subadmin",
@@ -2021,6 +2035,18 @@
       "currency": "INR",
       "createdAt": "2026-12-29T15:28:57.583Z",
       "updatedAt": "2026-12-29T15:28:57.583Z"
+    },
+    {
+      "_id": "66bc8ac88486e5f1086fb7a9",
+      "ownerType": "user",
+      "ownerId": "f848b8eb8d08b19271eb4d5c",
+      "balance": 0,
+      "pendingBalance": 0,
+      "totalEarned": 0,
+      "totalWithdrawn": 0,
+      "currency": "INR",
+      "createdAt": "2026-12-30T05:03:06.147Z",
+      "updatedAt": "2026-12-30T05:03:06.147Z"
     }
   ],
   "walletEntries": [],

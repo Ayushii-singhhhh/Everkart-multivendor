@@ -150,7 +150,7 @@ export const ProductSlider = ({
   return (
     <div className={`w-full  ${className}`}>
       {/* ================= Section Header ================= */}
-      <div className="mb-4 sm:mb-8 space-y-1.5 sm:space-y-0">
+      <div className="mb-2.5 sm:mb-3 space-y-1 sm:space-y-0">
         {/* Row 1: Title & Badge on Left | Explore All & Navigation on Right */}
         <div className="flex items-center justify-between gap-3">
           <div className="flex items-center gap-2 sm:gap-3">
