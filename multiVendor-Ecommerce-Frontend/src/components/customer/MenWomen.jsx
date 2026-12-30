@@ -562,11 +562,11 @@ export const MenWomen = () => {
 
         {/* Product Cards Row Carousel */}
         {currentLoading ? (
-          <div className="flex gap-3.5 sm:gap-4 overflow-x-auto pb-4 no-scrollbar w-screen relative left-1/2 -translate-x-1/2 md:w-full md:relative md:left-auto md:translate-x-0 px-3 md:px-0">
+          <div className="flex gap-[10px] sm:gap-4 overflow-x-auto pb-4 no-scrollbar w-screen relative left-1/2 -translate-x-1/2 md:w-full md:relative md:left-auto md:translate-x-0 px-3 md:px-0">
             {[1, 2, 3, 4, 5].map((idx) => (
               <div
                 key={idx}
-                className="w-[200px] sm:w-[230px] lg:w-[245px] shrink-0 flex flex-col space-y-2 animate-pulse"
+                className="w-[46vw] basis-[46vw] min-w-0 sm:basis-auto sm:w-[230px] lg:w-[245px] shrink-0 flex flex-col space-y-2 animate-pulse"
               >
                 <div className="bg-white/20 rounded-2xl aspect-[3/4]" />
                 <div className="h-3 bg-white/20 rounded w-1/3" />
@@ -595,7 +595,7 @@ export const MenWomen = () => {
           <div
             ref={carouselRef}
             onScroll={handleScroll}
-            className="flex items-stretch gap-4 overflow-x-auto overscroll-x-contain pb-4 no-scrollbar snap-x snap-mandatory scroll-smooth w-screen relative left-1/2 -translate-x-1/2 md:w-full md:relative md:left-auto md:translate-x-0 px-3 md:px-0 scroll-pl-3 scroll-pr-3 md:scroll-pl-0 md:scroll-pr-0"
+            className="flex items-stretch gap-[10px] sm:gap-4 overflow-x-auto overscroll-x-contain pb-4 no-scrollbar snap-x snap-mandatory scroll-smooth w-screen relative left-1/2 -translate-x-1/2 md:w-full md:relative md:left-auto md:translate-x-0 px-3 md:px-0 scroll-pl-3 scroll-pr-3 md:scroll-pl-0 md:scroll-pr-0"
           >
             {filteredProducts.map((product) => (
               <ProductCard
@@ -603,7 +603,7 @@ export const MenWomen = () => {
                 product={product}
                 showRank={false}
                 showVipBadge={false}
-                className="shrink-0 w-[250px] snap-start !rounded-[12px] bg-white"
+                className="shrink-0 w-[46vw] basis-[46vw] min-w-0 sm:basis-auto sm:w-[250px] snap-start !rounded-[12px] bg-white"
               />
             ))}
           </div>

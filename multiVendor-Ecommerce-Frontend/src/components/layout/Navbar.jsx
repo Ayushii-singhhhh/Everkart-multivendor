@@ -804,26 +804,26 @@ export const Navbar = () => {
         />
       </div>
 
-      <div className="w-full px-3 sm:px-5 lg:px-10 py-1.5 flex items-center justify-between gap-2 sm:gap-3 lg:gap-5 bg-white max-w-full box-border">
+      <div className="w-full px-3 py-2 sm:px-5 sm:py-1.5 lg:px-10 flex items-center justify-between gap-2 sm:gap-3 lg:gap-5 bg-white max-w-full box-border">
         {/* Left: Brand Logo + Delivery Location */}
-        <div className="flex flex-col items-start justify-center flex-shrink-0 min-w-0">
-          <Link to="/" aria-label="Everkart Home" className="inline-flex flex-col group leading-none">
-            <EverkartLogo variant="dark" size="sm" subtitle="Marketplace" className="!h-[36px] w-auto" />
+        <div className="flex flex-col items-start justify-center min-w-0 sm:flex-shrink-0">
+          <Link to="/" aria-label="Everkart Home" className="inline-flex flex-col group leading-none max-w-full">
+            <EverkartLogo variant="dark" size="sm" subtitle="Marketplace" className="!h-[28px] sm:!h-[36px] w-auto" />
           </Link>
 
           {/* Delivery Location Selector (aligned under "Everkart" starting at "E") */}
           <button
             type="button"
             onClick={() => setLocationModalOpen(true)}
-            className="flex items-center gap-1 ml-[50px] -mt-[4px] max-w-[calc(100%-50px)] text-[11px] leading-tight font-medium text-text-secondary hover:text-prime-blue transition-colors group text-left cursor-pointer"
+            className="flex items-center gap-1 ml-[38px] sm:ml-[50px] -mt-[2px] sm:-mt-[4px] max-w-[calc(100%-38px)] sm:max-w-[calc(100%-50px)] text-[10px] sm:text-[11px] leading-tight font-medium text-text-secondary hover:text-prime-blue transition-colors group text-left cursor-pointer"
             title="Choose delivery location"
             aria-label={`Delivery location: ${selectedLocation}`}
           >
-            <LocationPinIcon className="w-3 h-3 text-prime-blue group-hover:text-prime-gold transition-colors flex-shrink-0" />
+            <LocationPinIcon className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-prime-blue group-hover:text-prime-gold transition-colors flex-shrink-0" />
             <span className="truncate font-semibold transition-colors text-text-primary group-hover:text-prime-blue">
               {selectedLocation}
             </span>
-            <ChevronDown className="w-3 h-3 text-text-secondary group-hover:text-prime-blue transition-transform group-hover:translate-y-0.5 flex-shrink-0" />
+            <ChevronDown className="w-2.5 h-2.5 sm:w-3 sm:h-3 text-text-secondary group-hover:text-prime-blue transition-transform group-hover:translate-y-0.5 flex-shrink-0" />
           </button>
         </div>
 
@@ -982,12 +982,12 @@ export const Navbar = () => {
                 setUserMenuOpen(false);
                 setCurrencyDropdownOpen(false);
               }}
-              className="min-w-[44px] min-h-[44px] rounded-[10px] transition-all relative shadow-sm flex items-center justify-center shrink-0 active:scale-95 border border-gray-200/90 hover:border-black/30 bg-white hover:bg-gray-50/80 text-gray-700 hover:text-rose-600 cursor-pointer"
+              className="w-9 h-9 sm:w-auto sm:h-auto sm:min-w-[44px] sm:min-h-[44px] rounded-[10px] transition-all relative shadow-sm flex items-center justify-center shrink-0 active:scale-95 border border-gray-200/90 hover:border-black/30 bg-white hover:bg-gray-50/80 text-gray-700 hover:text-rose-600 cursor-pointer"
               title="My Favorites / Wishlist"
               aria-label={`Wishlist, ${isCustomerLoggedIn ? uniqueWishlist.length : 0} items`}
             >
               <Heart
-                className={`w-3.5 h-3.5 sm:w-4 sm:h-4 stroke-[1.8] ${isCustomerLoggedIn && uniqueWishlist.length > 0 ? 'text-rose-600 fill-rose-500' : 'text-gray-700'
+                className={`w-[18px] h-[18px] sm:w-4 sm:h-4 stroke-[1.8] ${isCustomerLoggedIn && uniqueWishlist.length > 0 ? 'text-rose-600 fill-rose-500' : 'text-gray-700'
                   }`}
               />
               {isCustomerLoggedIn && uniqueWishlist.length > 0 && (
@@ -1139,11 +1139,11 @@ export const Navbar = () => {
                 openCartDrawer();
               }
             }}
-            className="flex min-w-[44px] min-h-[44px] rounded-[10px] transition-all relative shadow-sm items-center justify-center shrink-0 active:scale-95 border border-gray-200/90 hover:border-black/30 bg-white hover:bg-gray-50/80 text-gray-700 hover:text-black cursor-pointer"
+            className="flex w-9 h-9 sm:w-auto sm:h-auto sm:min-w-[44px] sm:min-h-[44px] rounded-[10px] transition-all relative shadow-sm items-center justify-center shrink-0 active:scale-95 border border-gray-200/90 hover:border-black/30 bg-white hover:bg-gray-50/80 text-gray-700 hover:text-black cursor-pointer"
             title="Open Shopping Cart"
             aria-label={`Shopping cart, ${totalCartCount} ${totalCartCount === 1 ? 'item' : 'items'}`}
           >
-            <ShoppingCart className="w-4 h-4 stroke-[1.8]" aria-hidden="true" />
+            <ShoppingCart className="w-[18px] h-[18px] sm:w-4 sm:h-4 stroke-[1.8]" aria-hidden="true" />
             {totalCartCount > 0 && (
               <span className="absolute -top-1.5 -right-1.5 min-w-[18px] h-[18px] px-1 text-[10px] font-poppins font-bold rounded-full flex items-center justify-center shadow-sm bg-black text-white">
                 {totalCartCount}
@@ -1177,12 +1177,12 @@ export const Navbar = () => {
               <button
                 type="button"
                 onClick={() => openLoginModal('signin')}
-                className="flex h-[44px] min-h-[44px] px-2.5 sm:px-3.5 rounded-[10px] transition-all items-center gap-1.5 text-xs font-semibold shadow-sm active:scale-95 cursor-pointer shrink-0 bg-[#FF5A00] hover:bg-[#E04F00] text-white"
+                className="flex w-9 h-9 sm:w-auto sm:h-[44px] sm:min-h-[44px] justify-center px-0 sm:px-3.5 rounded-[10px] transition-all items-center gap-1.5 text-xs font-semibold shadow-sm active:scale-95 cursor-pointer shrink-0 bg-[#FF5A00] hover:bg-[#E04F00] text-white"
                 title="Sign In"
                 aria-label="Account sign in"
               >
-                <User className="w-4 h-4 stroke-[2] text-white" aria-hidden="true" />
-                <span className="whitespace-nowrap">Sign In</span>
+                <User className="w-[18px] h-[18px] sm:w-4 sm:h-4 stroke-[2] text-white" aria-hidden="true" />
+                <span className="hidden sm:inline whitespace-nowrap">Sign In</span>
               </button>
             )}
 
@@ -1287,21 +1287,21 @@ export const Navbar = () => {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(true)}
-            className="min-w-[44px] min-h-[44px] border border-gray-200/90 hover:border-black/30 rounded-[10px] md:hidden text-gray-700 hover:text-black flex items-center justify-center cursor-pointer active:scale-95 shrink-0"
+            className="w-9 h-9 sm:min-w-[44px] sm:min-h-[44px] border border-gray-200/90 hover:border-black/30 rounded-[10px] md:hidden text-gray-700 hover:text-black flex items-center justify-center cursor-pointer active:scale-95 shrink-0"
             title="Open Menu"
             aria-label="Open navigation menu"
             aria-expanded={mobileMenuOpen}
           >
-            <Menu className="w-5 h-5" aria-hidden="true" />
+            <Menu className="w-[18px] h-[18px] sm:w-5 sm:h-5" aria-hidden="true" />
           </button>
         </div>
       </div>
 
       {/* Mobile Persistent Search Bar (Always visible on mobile beneath header controls) */}
       {isCustomerContext && (
-        <div className="md:hidden px-3 pb-2.5 bg-white">
+        <div className="md:hidden px-3 pb-2 sm:pb-2.5 bg-white">
           <form onSubmit={handleSearchSubmit} className="relative" role="search">
-            <div className="flex items-center w-full min-h-[44px] bg-[#F1F5F9] focus-within:bg-white focus-within:ring-2 focus-within:ring-prime-blue/20 border border-black/[0.06] focus-within:border-prime-blue rounded-xl px-3 transition-all">
+            <div className="flex items-center w-full h-[40px] sm:min-h-[44px] bg-[#F1F5F9] focus-within:bg-white focus-within:ring-2 focus-within:ring-prime-blue/20 border border-black/[0.06] focus-within:border-prime-blue rounded-xl px-3 transition-all">
               <Search className="w-4 h-4 text-prime-blue/60 mr-2 shrink-0" aria-hidden="true" />
               <input
                 type="search"
@@ -1309,7 +1309,7 @@ export const Navbar = () => {
                 onChange={(e) => setSearchQuery(e.target.value)}
                 placeholder={placeholderText || "Search products, brands..."}
                 aria-label="Search products"
-                className="w-full py-2 text-sm text-text-primary placeholder:text-gray-400 outline-none bg-transparent"
+                className="w-full py-1.5 text-sm text-text-primary placeholder:text-gray-400 outline-none bg-transparent"
               />
               {searchQuery && (
                 <button
@@ -1338,32 +1338,32 @@ export const Navbar = () => {
           {/* Slide-in Sidebar Panel */}
           <div className="fixed inset-y-0 left-0 w-[86%] max-w-sm bg-white shadow-2xl flex flex-col z-10 transform transition-transform duration-300 ease-out overflow-hidden">
             {/* Sidebar Top Header */}
-            <div className="p-4 border-b border-black/[0.08] flex items-center justify-between bg-surface/80">
+            <div className="px-4 py-2.5 border-b border-black/[0.08] flex items-center justify-between bg-surface/80">
               <Link
                 to="/"
                 onClick={() => setMobileMenuOpen(false)}
                 className="flex flex-col"
               >
-                <EverkartLogo variant="dark" size="sm" subtitle="Marketplace" />
+                <EverkartLogo variant="dark" size="sm" subtitle="Marketplace" className="!h-[32px] w-auto" />
               </Link>
               <button
                 type="button"
                 onClick={() => setMobileMenuOpen(false)}
-                className="min-w-[44px] min-h-[44px] rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:text-black hover:bg-gray-100 cursor-pointer active:scale-95"
+                className="w-9 h-9 rounded-full border border-gray-200 flex items-center justify-center text-gray-600 hover:text-black hover:bg-gray-100 cursor-pointer active:scale-95"
                 aria-label="Close menu"
               >
-                <X className="w-5 h-5" />
+                <X className="w-4 h-4" />
               </button>
             </div>
 
             {/* Scrollable Drawer Content */}
-            <div className="flex-1 overflow-y-auto px-4 py-4 space-y-4">
-              {/* Primary Navigation Shortcuts (44px tap height, clean active state) */}
-              <nav aria-label="Mobile storefront navigation" className="grid grid-cols-2 gap-2">
+            <div className="flex-1 overflow-y-auto px-4 py-3 space-y-3">
+              {/* Primary Navigation Shortcuts (3 equal buttons, 40px height) */}
+              <nav aria-label="Mobile storefront navigation" className="grid grid-cols-3 gap-2">
                 <Link
                   to="/"
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`min-h-[44px] px-3 rounded-xl border text-xs font-bold flex items-center justify-center transition-colors ${
+                  className={`h-[40px] px-2 rounded-xl border text-xs font-bold flex items-center justify-center transition-colors ${
                     location.pathname === '/'
                       ? 'bg-prime-blue text-white border-prime-blue'
                       : 'bg-white text-stone-800 border-stone-200 hover:bg-stone-50'
@@ -1374,7 +1374,7 @@ export const Navbar = () => {
                 <Link
                   to="/customer/categories"
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`min-h-[44px] px-3 rounded-xl border text-xs font-bold flex items-center justify-center transition-colors ${
+                  className={`h-[40px] px-2 rounded-xl border text-xs font-bold flex items-center justify-center transition-colors ${
                     location.pathname.includes('/categories') && !location.search.includes('vertical=sale')
                       ? 'bg-prime-blue text-white border-prime-blue'
                       : 'bg-white text-stone-800 border-stone-200 hover:bg-stone-50'
@@ -1386,7 +1386,7 @@ export const Navbar = () => {
                 <Link
                   to="/luxury-store"
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`min-h-[44px] px-3 rounded-xl border text-xs font-bold flex items-center justify-center gap-1.5 transition-colors ${
+                  className={`h-[40px] px-2 rounded-xl border text-xs font-bold flex items-center justify-center gap-1.5 transition-colors ${
                     isLuxuryPage
                       ? 'bg-[#131A2E] text-white border-[#D4AF37]'
                       : 'bg-[#F5F7FB] text-[#131A2E] border-[#D4AF37]/60 hover:bg-slate-100'
@@ -1399,7 +1399,7 @@ export const Navbar = () => {
                 <Link
                   to="/customer/categories?vertical=sale"
                   onClick={() => setMobileMenuOpen(false)}
-                  className={`min-h-[44px] px-3 rounded-xl border text-xs font-bold flex items-center justify-center transition-colors ${
+                  className={`h-[40px] px-2 rounded-xl border text-xs font-bold flex items-center justify-center transition-colors ${
                     location.search.includes('vertical=sale')
                       ? 'bg-prime-red text-white border-prime-red'
                       : 'bg-rose-50/70 text-prime-red border-rose-200 hover:bg-rose-50'
@@ -1463,45 +1463,51 @@ export const Navbar = () => {
                       Sign Out
                     </button>
                   </div>
-                  <div className="grid grid-cols-3 gap-1.5 pt-2 border-t border-black/[0.06] text-xs">
+                  <div className="grid grid-cols-4 gap-1.5 pt-2 border-t border-black/[0.06]">
                     <Link
                       to="/customer/profile"
                       onClick={() => setMobileMenuOpen(false)}
-                      className="py-1 px-1.5 rounded-md bg-white border border-stone-200 text-center font-medium text-stone-700 hover:text-black truncate"
+                      className="py-2 px-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-black flex flex-col items-center justify-center gap-1"
                     >
-                      Profile
+                      <User className="w-4 h-4 text-stone-600" />
+                      <span className="text-[12px] font-medium leading-tight truncate max-w-full">Profile</span>
                     </Link>
                     <Link
                       to="/customer/orders"
                       onClick={() => setMobileMenuOpen(false)}
-                      className="min-h-[44px] py-2 px-2 rounded-md bg-white border border-stone-200 text-center font-medium text-stone-700 hover:text-black flex items-center justify-center truncate"
+                      className="py-2 px-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-black flex flex-col items-center justify-center gap-1"
                     >
-                      Orders
+                      <Package className="w-4 h-4 text-stone-600" />
+                      <span className="text-[12px] font-medium leading-tight truncate max-w-full">Orders</span>
                     </Link>
                     <Link
                       to="/customer/wishlist"
                       onClick={() => setMobileMenuOpen(false)}
-                      className="min-h-[44px] py-2 px-2 rounded-md bg-white border border-stone-200 text-center font-medium text-stone-700 hover:text-black flex items-center justify-center gap-1 truncate"
+                      className="relative py-2 px-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-black flex flex-col items-center justify-center gap-1"
                     >
-                      <span>Favs</span>
-                      {uniqueWishlist.length > 0 && (
-                        <span className="min-w-[14px] h-[14px] px-0.5 rounded-full text-[8.5px] font-bold bg-rose-500 text-white flex items-center justify-center">
-                          {uniqueWishlist.length}
-                        </span>
-                      )}
+                      <div className="relative">
+                        <Heart className="w-4 h-4 text-stone-600" />
+                        {uniqueWishlist.length > 0 && (
+                          <span className="absolute -top-1.5 -right-2 min-w-[14px] h-[14px] px-0.5 rounded-full text-[8.5px] font-bold bg-rose-500 text-white flex items-center justify-center">
+                            {uniqueWishlist.length}
+                          </span>
+                        )}
+                      </div>
+                      <span className="text-[12px] font-medium leading-tight truncate max-w-full">Favs</span>
                     </Link>
                     <Link
                       to="/customer/coupons"
                       onClick={() => setMobileMenuOpen(false)}
-                      className="min-h-[44px] py-2 px-2 rounded-md bg-white border border-stone-200 text-center font-medium text-stone-700 hover:text-black flex items-center justify-center truncate"
+                      className="py-2 px-1 rounded-lg bg-white border border-stone-200 text-stone-700 hover:text-black flex flex-col items-center justify-center gap-1"
                     >
-                      Coupons
+                      <Ticket className="w-4 h-4 text-stone-600" />
+                      <span className="text-[12px] font-medium leading-tight truncate max-w-full">Coupons</span>
                     </Link>
                     {Boolean(customerUser?.isPromoter) && (
                       <Link
                         to="/customer/promoter-coupons"
                         onClick={() => setMobileMenuOpen(false)}
-                        className="col-span-2 min-h-[44px] py-2 px-2 rounded-md bg-amber-50 border border-amber-200 text-center font-semibold text-amber-900 hover:bg-amber-100 flex items-center justify-center truncate"
+                        className="col-span-4 min-h-[40px] py-2 px-2 rounded-lg bg-amber-50 border border-amber-200 text-center text-xs font-semibold text-amber-900 hover:bg-amber-100 flex items-center justify-center truncate"
                       >
                         Promoter Coupons
                       </Link>
@@ -1512,10 +1518,10 @@ export const Navbar = () => {
 
               {/* Categories Navigation with Accordion Submenu */}
               <div className="pt-2 border-t border-black/[0.06]">
-                <div className="text-[10px] font-mono uppercase tracking-[0.2em] text-text-secondary font-bold mb-2.5 px-1">
-                  Browse Luxury Categories
+                <div className="text-xs font-semibold text-text-secondary mb-2 px-1">
+                  Shop by category
                 </div>
-                <div className="space-y-1.5">
+                <div className="divide-y divide-black/[0.06] border-y border-black/[0.06]">
                   {allCategories.map((cat, cIdx) => {
                     const catId = cat._id || cat.id || `cat-${cIdx}`;
                     const isExpanded = mobileExpandedCategory === catId;
@@ -1524,7 +1530,7 @@ export const Navbar = () => {
                     return (
                       <div
                         key={catId}
-                        className="rounded-xl border border-black/[0.06] overflow-hidden bg-white shadow-xs transition-all"
+                        className="bg-white transition-colors"
                       >
                         {/* Category Accordion Header */}
                         <button
@@ -1535,17 +1541,17 @@ export const Navbar = () => {
                               dispatch(fetchCategorySubcategories(catId));
                             }
                           }}
-                          className={`w-full min-h-[44px] flex items-center justify-between py-2.5 px-3 text-[13px] font-alexandria font-normal uppercase tracking-wider transition-colors cursor-pointer ${
+                          className={`w-full h-[44px] flex items-center justify-between px-2 text-[14px] font-medium transition-colors cursor-pointer ${
                             isExpanded
                               ? 'bg-prime-blue text-white'
                               : 'text-text-primary hover:bg-[#F1F5F9]'
                           }`}
                         >
-                          <div className="flex items-center gap-2">
-                            <span className="notranslate">{cat.name}</span>
+                          <div className="flex items-center gap-2 min-w-0">
+                            <span className="notranslate truncate">{cat.name}</span>
                           </div>
                           <ChevronDown
-                            className={`w-4 h-4 transition-transform duration-200 ${
+                            className={`w-4 h-4 shrink-0 transition-transform duration-200 ${
                               isExpanded ? 'rotate-180 text-white' : 'text-gray-400'
                             }`}
                           />
